@@ -1,0 +1,30 @@
+---
+title: Income ETF payouts with return of capital, 2015 to mid-2026
+homepage: https://doi.org/10.5281/zenodo.25095101
+category: Finance
+description: Per-payout distribution history for 199 option-income and covered-call ETFs from 14 issuers (6,431 payouts, ex-dates 2015-12-25 to 2026-06-11), with the share of each payout the fund estimated as return of capital (5,014 payouts carry a figure). Every row comes from an issuer's own distribution page or a Section 19(a) notice, with a link to the source document where available. Frozen release with a six-month delay. Archived on Zenodo with a DOI.
+version: '2026-06-11'
+keywords: covered call ETF, option income ETF, distributions, dividends, return of capital, Section 19(a) notice, YieldMax, ETF payouts
+temporal: 2015-2026
+spatial: United States
+access_level: public
+copyrights: CC BY 4.0. Compiled from issuer distribution pages and Section 19(a) notices by Derivative Income ETFs (Aseity Research).
+language: en
+license: CC BY 4.0
+publisher:
+- name: Derivative Income ETFs
+  web: https://derivativeincomeetfs.com
+organization:
+- name: Aseity Research
+  web: https://derivativeincomeetfs.com
+issued_time: '2026.12'
+sources:
+- name: income-etf-payouts-roc-2026-06-11.csv
+  access_url: https://zenodo.org/records/25095101/files/income-etf-payouts-roc-2026-06-11.csv?download=1
+references:
+- title: Zenodo deposit (DOI 10.5281/zenodo.25095101)
+  reference: https://doi.org/10.5281/zenodo.25095101
+- title: GitHub repository
+  reference: https://github.com/matthewnorth/income-etf-payouts-roc
+- title: Hugging Face dataset
+  reference: https://huggingface.co/datasets/derivativeincomeetfs/income-etf-payouts-roc
